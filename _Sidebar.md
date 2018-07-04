@@ -1,6 +1,6 @@
 ## 1. Harvester Installation and Configuration
 ## 2. Harvester Main Menu
-1. Harvester(H)
+1. Harvester(H) 
 2. Submit Order(O)  
 3. Confirm shipment(C)
 4. Settings(S)
