@@ -13,7 +13,7 @@ Download: doc.ibport.com/harvester
 
 ### System Setting
 
-Order Submission:XXXXXXXXX.
+Order Submission: Settings for order submit. Especially for warehouse address. 
 
 ![submission](https://github.com/wangliarchi/Harvester-/blob/master/submission.jpg)
 
