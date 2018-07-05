@@ -8,5 +8,37 @@ Below is an overview of features that Harvester provided. Generally speaking, th
 ### Harvester Installation
 Download: doc.ibport.com/harvester
 
+### Configuration
+![Setting](https://github.com/wangliarchi/Harvester-/blob/master/photo_2018-07-05_15-32-18.jpg)
 
+### System Setting
 
+Order Submission:XXXXXXXXX.
+
+![submission](https://github.com/wangliarchi/Harvester-/blob/master/submission.jpg)
+
+Order Export: Auto export orders from 6:45am-7:15am (Time Adjustable).
+
+![Export](https://github.com/wangliarchi/Harvester-/blob/master/export.jpg)
+
+Order Confirmation: Auto confirm at 12:00pm-2:00pm (Time Adjustable).
+
+![Confirm](https://github.com/wangliarchi/Harvester-/blob/master/confirmation.jpg)
+
+Common Letters: Default -> No Auto send gray label letter. 
+
+![Common Letter](https://github.com/wangliarchi/Harvester-/blob/master/letter.jpg)
+
+Self Order
+Spreadsheet Id: Each area have their own Self Order Google Sheet.
+Stats Spreadsheet Id: this sheet is for Leave feedback use.
+
+![SelfOrder](https://github.com/wangliarchi/Harvester-/blob/master/selforders.jpg)
+
+Sync ASINS
+
+![Sync](https://github.com/wangliarchi/Harvester-/blob/master/sync.jpg)
+
+Download Invoices
+
+![invoices](https://github.com/wangliarchi/Harvester-/blob/master/invoice.jpg)
