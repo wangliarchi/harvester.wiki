@@ -9,15 +9,15 @@
 7. [Tool(T)](https://github.com/wangliarchi/harvester/wiki/Tool)
 8. [Help(H)](https://github.com/wangliarchi/harvester/wiki/Help)
 ## 3. Harvester Sub Menu
-1. Settings
-2. System Settings
-3. Export Orders
-4. Confirm Shipments
-5. Find Suppliers
-6. Submit Orders
-7. Submit Addon Orders
-8. Common Letters
-9. Submit Self Orders
-10. Report a Bug
+1. [Settings](https://github.com/wangliarchi/harvester/wiki/3.1-Settings)
+2. [System Settings](https://github.com/wangliarchi/harvester/wiki/3.2-System-Settings)
+3. [Export Orders](https://github.com/wangliarchi/harvester/wiki/3.3-Export-Orders)
+4. [Confirm Shipments](https://github.com/wangliarchi/harvester/wiki/3.4-Confirm-Shipments)
+5. [Find Suppliers](https://github.com/wangliarchi/harvester/wiki/3.5-Find-Suppliers)
+6. [Submit Orders](https://github.com/wangliarchi/harvester/wiki/3.6-Submit-Orders)
+7. [Submit Addon Orders](https://github.com/wangliarchi/harvester/wiki/3.7-Submit-Addon-Orders)
+8. [Common Orders](https://github.com/wangliarchi/harvester/wiki/3.8-Common-Letters)
+9. [Submit Self Orders](https://github.com/wangliarchi/harvester/wiki/3.9-Submit-Self-Orders)
+10. [Report a Bug](https://github.com/wangliarchi/harvester/wiki/3.10-Report-a-Bug)
 
 
