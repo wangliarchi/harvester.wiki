@@ -5,9 +5,9 @@
 3. [Confirm Shipment](https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment)
 4. [Settings](https://github.com/wangliarchi/harvester/wiki/Settings)
 5. [Self Order](https://github.com/wangliarchi/harvester/wiki/Self-Order)
-6. Finance
-7. Tool
-8. Help
+6. [Finance](https://github.com/wangliarchi/harvester/wiki/Finance)
+7. [Tool](https://github.com/wangliarchi/harvester/wiki/Tool)
+8. [Help](https://github.com/wangliarchi/harvester/wiki/Help)
 ## 3. Harvester Sub Menu
 1. Settings
 2. System Settings
