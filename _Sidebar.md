@@ -2,7 +2,7 @@
 ## 2. Harvester Main Menu
 1. [Harvester](https://github.com/wangliarchi/harvester/wiki/2.1-Harvester(H)) 
 2. [Submit Orders](https://github.com/wangliarchi/harvester/wiki/Submit-Orders)
-3. [https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment](Confirm Shipment)
+3. [Confirm Shipment](https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment)
 4. Settings
 5. Self Order
 6. Finance
