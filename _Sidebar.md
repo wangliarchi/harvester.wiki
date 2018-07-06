@@ -1,13 +1,13 @@
 ## 1. [Harvester Installation and Configuration](https://github.com/wangliarchi/harvester/wiki/Harvester-Installation-and-Configuration)
 ## 2. Harvester Main Menu
-1. [Harvester](https://github.com/wangliarchi/harvester/wiki/2.1-Harvester(H)) 
-2. [Submit Orders](https://github.com/wangliarchi/harvester/wiki/Submit-Orders)
-3. [Confirm Shipment](https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment)
-4. [Settings](https://github.com/wangliarchi/harvester/wiki/Settings)
-5. [Self Order](https://github.com/wangliarchi/harvester/wiki/Self-Order)
-6. [Finance](https://github.com/wangliarchi/harvester/wiki/Finance)
-7. [Tool](https://github.com/wangliarchi/harvester/wiki/Tool)
-8. [Help](https://github.com/wangliarchi/harvester/wiki/Help)
+1. [Harvester(H)](https://github.com/wangliarchi/harvester/wiki/2.1-Harvester(H)) 
+2. [Submit Orders{S}](https://github.com/wangliarchi/harvester/wiki/Submit-Orders)
+3. [Confirm Shipment(C)](https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment)
+4. [Settings(S)](https://github.com/wangliarchi/harvester/wiki/Settings)
+5. [Self Order(S)](https://github.com/wangliarchi/harvester/wiki/Self-Order)
+6. [Finance(F)](https://github.com/wangliarchi/harvester/wiki/Finance)
+7. [Tool(T)](https://github.com/wangliarchi/harvester/wiki/Tool)
+8. [Help(H)](https://github.com/wangliarchi/harvester/wiki/Help)
 ## 3. Harvester Sub Menu
 1. Settings
 2. System Settings
