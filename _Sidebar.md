@@ -1,6 +1,6 @@
-## 1. [Harvester Installation and Configuration](https://github.com/wangliarchi/harvester/wiki/1.-Harvester-Installation-and-Configuration)
-1. Harvester Installation
-2. Harvester Configuration
+## 1. Harvester Installation and Configuration
+1. [Harvester Installation](https://github.com/wangliarchi/harvester/wiki/1.1-Harvester-Installation)
+2. [Harvester Configuration](https://github.com/wangliarchi/harvester/wiki/1.2-Harvester-Configuration)
 ## 2. Harvester Main Menu
 1. [Harvester(H)](https://github.com/wangliarchi/harvester/wiki/2.1-Harvester(H)) 
 2. [Submit Orders(S)](https://github.com/wangliarchi/harvester/wiki/2.2-Submit-Orders)
