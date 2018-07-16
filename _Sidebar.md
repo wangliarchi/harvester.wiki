@@ -1,7 +1,7 @@
 ## 1. [Harvester Installation and Configuration](https://github.com/wangliarchi/harvester/wiki/1.-Harvester-Installation-and-Configuration)
 ## 2. Harvester Main Menu
 1. [Harvester(H)](https://github.com/wangliarchi/harvester/wiki/2.1-Harvester(H)) 
-2. [Submit Orders{S}](https://github.com/wangliarchi/harvester/wiki/Submit-Orders)
+2. [Submit Orders(S)](https://github.com/wangliarchi/harvester/wiki/2.2-Submit-Orders)
 3. [Confirm Shipment(C)](https://github.com/wangliarchi/harvester/wiki/Confirm-Shipment)
 4. [Settings(S)](https://github.com/wangliarchi/harvester/wiki/Settings)
 5. [Self Order(S)](https://github.com/wangliarchi/harvester/wiki/Self-Order)
